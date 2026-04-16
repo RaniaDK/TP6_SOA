@@ -1,0 +1,18 @@
+[
+  {
+    "id": "785bafc7-bdd4-4f0b-8e28-8e378552dc57",
+    "userId": "32bdbe73-1126-4a87-886a-af81db76cdbb",
+    "name": "iPhone 15",
+    "type": "smartphone",
+    "serialNumber": "SN987654",
+    "status": "active"
+  },
+  {
+    "id": "9b627798-b566-443d-8b23-9146e130f3dd",
+    "userId": "9bd727d3-5e6a-40fc-9174-f6d8aef9af0d",
+    "name": "iPhone 15",
+    "type": "smartphone",
+    "serialNumber": "SN987654",
+    "status": "active"
+  }
+]

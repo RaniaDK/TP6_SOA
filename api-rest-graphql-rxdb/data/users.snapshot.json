@@ -1,0 +1,20 @@
+[
+  {
+    "id": "d1ddeff6-ae18-4cb6-91e4-d2192f8982c3",
+    "name": "Ali2 Ben Salah",
+    "email": "ali@example2.com",
+    "password": "123456"
+  },
+  {
+    "id": "9bd727d3-5e6a-40fc-9174-f6d8aef9af0d",
+    "name": "Amira",
+    "email": "amira@example.com",
+    "password": "abc123"
+  },
+  {
+    "id": "32bdbe73-1126-4a87-886a-af81db76cdbb",
+    "name": "oumayma bayar",
+    "email": "oumayma@gmail.com",
+    "password": "123456"
+  }
+]

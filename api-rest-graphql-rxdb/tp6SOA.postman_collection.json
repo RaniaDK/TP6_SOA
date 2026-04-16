@@ -1,0 +1,486 @@
+{
+  "info": {
+    "_postman_id": "d90837e2-9937-4dc6-ae07-a365c3fb740d",
+    "name": "tp6SOA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51822546",
+    "_collection_link": "https://go.postman.co/collection/51822546-d90837e2-9937-4dc6-ae07-a365c3fb740d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "post user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Ali Ben Salah\",\r\n\"email\": \"ali@example.com\",\r\n\"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "post user",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"name\": \"Ali2 Ben Salah\",\r\n\"email\": \"ali@example2.com\",\r\n\"password\": \"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "116"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"74-eUZSp2Q0MVAmGoLwo1ejvO4t1Qs\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:04:56 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"d1ddeff6-ae18-4cb6-91e4-d2192f8982c3\",\n    \"name\": \"Ali2 Ben Salah\",\n    \"email\": \"ali@example2.com\",\n    \"password\": \"123456\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "get user",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get user",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "233"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"e9-EyIDppr5j01usaJlXl8888ek8bc\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:05:25 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": \"6c8ba697-84e1-44e9-af80-2ddb1e68462e\",\n        \"name\": \"Ali Ben Salah\",\n        \"email\": \"ali@example.com\",\n        \"password\": \"123456\"\n    },\n    {\n        \"id\": \"d1ddeff6-ae18-4cb6-91e4-d2192f8982c3\",\n        \"name\": \"Ali2 Ben Salah\",\n        \"email\": \"ali@example2.com\",\n        \"password\": \"123456\"\n    }\n]"
+        },
+        {
+          "name": "get user",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "459"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1cb-r/G3aDuSocPdjIId25BMZJYJ9BU\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:44:05 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": \"6c8ba697-84e1-44e9-af80-2ddb1e68462e\",\n        \"name\": \"Ali Ben Salah\",\n        \"email\": \"ali@example.com\",\n        \"password\": \"123456\"\n    },\n    {\n        \"id\": \"d1ddeff6-ae18-4cb6-91e4-d2192f8982c3\",\n        \"name\": \"Ali2 Ben Salah\",\n        \"email\": \"ali@example2.com\",\n        \"password\": \"123456\"\n    },\n    {\n        \"id\": \"9bd727d3-5e6a-40fc-9174-f6d8aef9af0d\",\n        \"name\": \"Amira\",\n        \"email\": \"amira@example.com\",\n        \"password\": \"abc123\"\n    },\n    {\n        \"id\": \"32bdbe73-1126-4a87-886a-af81db76cdbb\",\n        \"name\": \"oumayma bayar\",\n        \"email\": \"oumayma@gmail.com\",\n        \"password\": \"123456\"\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "post device",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "post device",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": \"32bdbe73-1126-4a87-886a-af81db76cdbb\",\r\n  \"name\": \"iPhone 15\",\r\n  \"type\": \"smartphone\",\r\n  \"serialNumber\": \"SN987654\",\r\n  \"status\": \"active\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/devices",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "devices"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "176"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"b0-C5xrwY6z4BSO+5n+Xnl9dgQhgb0\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:48:59 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"785bafc7-bdd4-4f0b-8e28-8e378552dc57\",\n    \"userId\": \"32bdbe73-1126-4a87-886a-af81db76cdbb\",\n    \"name\": \"iPhone 15\",\n    \"type\": \"smartphone\",\n    \"serialNumber\": \"SN987654\",\n    \"status\": \"active\"\n}"
+        },
+        {
+          "name": "post device",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": \"6c8ba697-84e1-44e9-af80-2ddb1e68462e\",\r\n  \"name\": \"pclenovo\",\r\n  \"type\": \"laptop\",\r\n  \"serialNumber\": \"SN987655\",\r\n  \"status\": \"active\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/devices",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "devices"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "171"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ab-pZSuJMwcVKVKA/LBOotnd2gLDoc\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:52:41 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"f2cf40e5-6c27-45f6-9d3e-1ef4f62b3b2f\",\n    \"userId\": \"6c8ba697-84e1-44e9-af80-2ddb1e68462e\",\n    \"name\": \"pclenovo\",\n    \"type\": \"laptop\",\n    \"serialNumber\": \"SN987655\",\n    \"status\": \"active\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "delete user",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "delete user",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/users/6c8ba697-84e1-44e9-af80-2ddb1e68462e",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "users",
+                "6c8ba697-84e1-44e9-af80-2ddb1e68462e"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "21"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"15-ga8EF/lp+ThIsc8w/OHbk4hPrME\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:53:18 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"success\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "affiche device apres supprime user",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "affiche device apres supprime user",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/devices",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "devices"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "178"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"b2-3CA+kkmE+RKoucpvadFbBuG+dUI\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:54:36 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": \"785bafc7-bdd4-4f0b-8e28-8e378552dc57\",\n        \"userId\": \"32bdbe73-1126-4a87-886a-af81db76cdbb\",\n        \"name\": \"iPhone 15\",\n        \"type\": \"smartphone\",\n        \"serialNumber\": \"SN987654\",\n        \"status\": \"active\"\n    }\n]"
+        }
+      ]
+    }
+  ]
+}
